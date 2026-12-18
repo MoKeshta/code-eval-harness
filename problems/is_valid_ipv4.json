@@ -1,0 +1,20 @@
+{
+  "id": "is_valid_ipv4",
+  "title": "Validate an IPv4 address",
+  "function_name": "is_valid_ipv4",
+  "prompt": "Write is_valid_ipv4(s) returning True only for a valid dotted-quad IPv4 address: exactly four decimal parts separated by '.', each 0-255, no leading zeros (except '0' itself), digits only, no surrounding whitespace.",
+  "tests": [
+    {"name": "valid", "args": ["192.168.1.1"], "expected": true},
+    {"name": "zeros", "args": ["0.0.0.0"], "expected": true},
+    {"name": "max", "args": ["255.255.255.255"], "expected": true},
+    {"name": "too_big", "args": ["256.1.1.1"], "expected": false},
+    {"name": "leading_zero", "args": ["01.2.3.4"], "expected": false},
+    {"name": "three_parts", "args": ["1.2.3"], "expected": false},
+    {"name": "five_parts", "args": ["1.2.3.4.5"], "expected": false},
+    {"name": "empty_part", "args": ["1..2.3"], "expected": false},
+    {"name": "letters", "args": ["a.b.c.d"], "expected": false},
+    {"name": "whitespace", "args": [" 1.2.3.4"], "expected": false},
+    {"name": "negative", "args": ["-1.2.3.4"], "expected": false},
+    {"name": "unicode_digits", "args": ["١.٢.٣.٤"], "expected": false}
+  ]
+}

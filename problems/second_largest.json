@@ -1,0 +1,15 @@
+{
+  "id": "second_largest",
+  "title": "Second largest distinct value",
+  "function_name": "second_largest",
+  "prompt": "Write second_largest(nums) that returns the second largest DISTINCT value in a list of integers, or None if there are fewer than two distinct values.",
+  "tests": [
+    {"name": "empty", "args": [[]], "expected": null},
+    {"name": "one_value", "args": [[5]], "expected": null},
+    {"name": "all_equal", "args": [[7, 7, 7]], "expected": null},
+    {"name": "basic", "args": [[1, 2, 3]], "expected": 2},
+    {"name": "duplicate_max", "args": [[3, 3, 2, 1]], "expected": 2},
+    {"name": "negatives", "args": [[-1, -5, -3]], "expected": -3},
+    {"name": "two_distinct", "args": [[4, 9, 9, 4]], "expected": 4}
+  ]
+}
